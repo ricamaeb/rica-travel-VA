@@ -1,0 +1,32 @@
+RICA TRAVEL VA — BRAND GUIDE
+
+Direction: calm, minimal, elevated, subtly feminine. Inspired by clean editorial web design.
+
+COLOR PALETTE
+Deep plum / logomark: #4C3B60
+Lavender accent: #78609C
+Light lilac: #E9E2F1
+Soft ivory: #FAF8FC
+Ink: #19171E
+Body text: #5A5861
+
+TYPOGRAPHY
+Website UI: system sans-serif stack (Apple / Segoe / Arial)
+Accent italic: Georgia, Times New Roman, serif
+Logo: custom vector serif R, no external font asset needed.
+
+LOGO ASSETS
+assets/logo-r.svg       Primary vector monogram for light backgrounds
+assets/logo-r-dark.svg  Reverse treatment for dark backgrounds
+assets/logo-r.png       High-resolution raster copy
+favicon.svg             Browser tab icon
+assets/apple-touch-icon.png  Homescreen icon
+
+Do not stretch the logo or place busy imagery behind it. Keep sufficient whitespace around the circular mark.
+
+PHOTO
+rica-photo.jpg is the user-supplied portrait. Keep the file name as is so the About section loads it correctly.
+
+MOTION
+Subtle scroll reveals, float effects and hover transitions.
+Respects prefers-reduced-motion.
